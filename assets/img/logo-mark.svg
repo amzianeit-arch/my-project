@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 193" width="280" height="193" role="img" aria-label="BTP Construction &amp; Civil Engineering">
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M54 168V42l86-24 86 24v126" stroke="#6B8E6B" stroke-width="12"/>
+    <path d="M92 168V78l48-15 48 15v90" stroke="#344C3A" stroke-width="12"/>
+    <path d="M36 168h208" stroke="#6B8E6B" stroke-width="10"/>
+    <path d="M140 18v150" stroke="#6B8E6B" stroke-width="6.5" opacity="0.65"/>
+  </g>
+</svg>

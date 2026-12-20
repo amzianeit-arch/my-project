@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1055 209" width="1055" height="209" role="img" aria-label="BTP Construction &amp; Civil Engineering">
+  <!-- Architectural structural frame monogram in sage & forest -->
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M24 176V46L96 22l72 24v130" stroke="#6B8E6B" stroke-width="11"/>
+    <path d="M56 176V82l40-14 40 14v94" stroke="#344C3A" stroke-width="11"/>
+    <path d="M12 176h168" stroke="#6B8E6B" stroke-width="9"/>
+    <path d="M96 22v154" stroke="#6B8E6B" stroke-width="6" opacity="0.65"/>
+  </g>
+  <!-- Letterhead lockup: tracked capitals + rule + subtitle -->
+  <text x="218" y="102" font-family="'Satoshi', system-ui, -apple-system, sans-serif" font-size="68" font-weight="700" letter-spacing="7" fill="#343631">BTP SPACES</text>
+  <line x1="220" y1="126" x2="1030" y2="126" stroke="#6B8E6B" stroke-width="2.5"/>
+  <text x="221" y="162" font-family="'Satoshi', system-ui, -apple-system, sans-serif" font-size="23" font-weight="500" letter-spacing="5.8" fill="#4F514A">CONSTRUCTION &amp; CIVIL ENGINEERING</text>
+</svg>
